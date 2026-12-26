@@ -28,6 +28,8 @@ A SnapReceipt is **not** a comprehensive smart contract audit and **not** a secu
 
 **$25 one-time.** No subscription. A re-snapshot of the same contract after a redeploy is $15.
 
+**Order a SnapReceipt:** https://buy.stripe.com/00wfZh3YJfkmamk6ODbQY0a — the checkout asks for the contract address (Ethereum Mainnet or Base) and, optionally, the verified source link. That's the whole intake.
+
 ## Why us
 
 We do this work on our own stack first — adversarial reviews, break-tests, and graded evidence are how every DreamNet product ships. The Settle/RedStone SNAP review (December 2026) is a public example of the method: two independent passes over the deployed contracts, every safeguard traced, honest negatives reported as negatives.
