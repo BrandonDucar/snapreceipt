@@ -1,0 +1,5 @@
+# SnapReceipt working files — reports contain client contract data; keep them local until published deliberately.
+reports/
+samples/
+*.local
+.DS_Store
